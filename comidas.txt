@@ -1,3 +1,7 @@
-ovos mexidos
-café coado
-repolho refogado no bacos
+
+CAFÉ DA MANHÃ:
+    - ovos mexidos
+    - café coado
+    - repolho refogado no bacos
+
+ALMOÇO:
